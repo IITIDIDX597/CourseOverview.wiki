@@ -1,0 +1,1 @@
+© 2018 Adam Kallish, Trope Collaborative
