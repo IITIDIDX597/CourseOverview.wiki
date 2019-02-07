@@ -112,5 +112,4 @@
 
 * User Stories  :  GitHub issues
 
-* Story Point Estimates  :  the way teams size the difficulty of a story that could affect velocity of completion. 1,
-* 2, 3, 5, 8, 13, 21, and 40 are the standard numbers.
+* Story Point Estimates  :  the way teams size the difficulty of a story that could affect velocity of completion. 1, 2, 3, 5, 8, 13, 21, and 40 are the standard numbers.
