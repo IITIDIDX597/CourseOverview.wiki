@@ -1,0 +1,1 @@
+Forking a repository allows you to make edits to files or code without overwriting changes. This is useful for when changes are needed but must be confirmed or discussed before finalizing. More info plus tutorial incoming soon.
