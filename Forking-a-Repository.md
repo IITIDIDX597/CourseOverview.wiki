@@ -24,3 +24,4 @@ Acceptace Criteria for student group projects will go through a series of forks 
 8. Once changes are agreed between team lead and member in rotation, a merge request is completed by the Team Lead, finalizing the changes made. 
 9. The next Team member makes edits to the file (which now included all prior merged edits) and completes steps 3 - 5 and the Team Lead will repeat steps 6-8. This is repeated with each team member and the Team Lead will make a last round of changes to finalize the acceptace criteria, merging changes made (as they are Team Lead). 
 10. The final file is confirmed acceptable in chat by all team members and then is considered ready to implement into a Kanban trackable state (issues, milestones, etc).
+
