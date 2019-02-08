@@ -1,7 +1,7 @@
 ### Intro
 Forking a repository allows you to make edits to files or code without overwriting changes. This is useful for when changes are needed but must be confirmed or discussed before finalizing. More info plus tutorial incoming soon.
 
-### Fork Vocabulary
+### Branch Vocabulary
 * Source File- The original copy of any file that will end up being edited within the forking process.
 * Branch- A sub category of a repository, where edits made to files are held but not applied to the source files. 
 * Staging- Organizing and tagging edits to a file as a group that is ready to be placed in a repository branch.
