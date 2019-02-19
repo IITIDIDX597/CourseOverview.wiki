@@ -17,5 +17,5 @@ Submit a pull request to the project owner about the changes you'd like them to 
 ### 4. Merging & Deploying
 Once your pull request has been reviewed and the branch passes your tests, you can deploy your changes to verify them in production.  If your branch causes issues, you can roll it back by deploying the existing master into production. If a pull request is accepted, it is merged into the master branch. 
 
-
+![branching cycle](https://lh3.googleusercontent.com/lbM0l_S03KEXrjRVpdssPb1ECkqeapmeA-4fmdstj_s-bap4RovR8CZy09pa1GwT8OLKrH3gKUEN2IW1kD7KCibYoxZXgS9nU6CyrdOU7AbqnwtffygfdRgbkhC5KpZjKeFrmOhmBq9AFYZbwp9PdlIaXvDTSxBLjCyiFWRHe7vhmqyyIeV5nd_ctRRdlZ07AXsY9VFpTpt0J5SPBDGGSJPZRiOcAkbUHwatCHDXNUsOsqSCL-xMeLo0_7CF4Js4uddfjxAp0GaT1xAa5ELnRH3LHfTlSN0bCjKzgv8EHupBzZ6T4HQ6sLYaemxrzwEOCIsb-sbeCOsMP1fPaU2rSV6icS2BhR88Ri-PHN1nyJvF68ckYtq1wqbBk6pR37MSmKj5ZqG7LeThoFI7cB-lFEeAgFtUsrLliQtSrUFbDCZEmIqDlj6TNO1argxqLXyhAr2pvZw9PB_KQ6yCDJKM9hOPPkKsbfiEkGyu80-7u-VCETSbNp2vht2edxDIj15WdcbaEFs21XVI3aQzjsRqKKHaitzdc8f1hiVHU9TBBXE2H-ZtBNxeC5sPTc2aqCxELA_vhassGZIddnLxYLzEbQm1XY-TirRjgIf7DX7hRIsGxr0W2xg-rj9kMCvH3IizaaHlancgCDtsDFeBNxzbpW_ASrL962Y=w658-h635-no)
 
