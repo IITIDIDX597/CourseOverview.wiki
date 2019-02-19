@@ -14,13 +14,12 @@ Branching allows team members to individually make edits to a source file withou
 Acceptance Criteria for student group projects will go through a series of forks in order to demonstrate common use of branching a repository to make edits. The edited file is then pushed to the new branch created in the fork. This is reviewed during a pull request and changes are added or reverted into the original branch and file. The edits, once merged, are now permanent and show to all team members.
 
 ### In general the process will follow this outline:
-1. The team creates a new file in the standard master branch of their team repository.
-2. Team members decide order with those least confident in Github use going later.
-3. The first team member in rotation will create a new branch called "[team member name] Edits [Year + Month]"
-4. This team member will make edits to the file, adding any acceptace criteria they are confident one. 
-5. The edits from step 4 are staged and pushed to the new edits branch and a pull request is made to the Team Lead.
-6. The Team lead provides the pull request and reviews cahnges made. 
-7. If changes are not appropriate, the team member in rotation is notified and another set of changes are provided. 
-8. Once changes are agreed between team lead and member in rotation, a merge request is completed by the Team Lead, finalizing the changes made. 
-9. The next Team member makes edits to the file (which now included all prior merged edits) and completes steps 3 - 5 and the Team Lead will repeat steps 6-8. This is repeated with each team member and the Team Lead will make a last round of changes to finalize the acceptace criteria, merging changes made (as they are Team Lead). 
-10. The final file is confirmed acceptable in chat by all team members and then is considered ready to implement into a Kanban trackable state (issues, milestones, etc).
+1. The product manager creates a new file in the standard master branch of their team repository. This file will be named for the story being defined "[team name] acceptance criteria [story number]
+3. Each team member in will create a new branch called "[team member name] Edits [Year + Month]"
+4. Each team member will add their version of story# [story number] to the file created in step 1, saving these edits in their branch. 
+5. The edits from step 4 are staged and pushed to the branch created in step 3 and a pull request is made to the Team Lead.
+6. The Team lead provides the pull request and reviews changes made. 
+7. Changes can be discussed and altered using github's threaded discussion and alert tools. 
+8. Once the team lead has chosen a branch with the edits they prefer, they will then merge that branch into the master source file, finalizing only the changes from the chosen branch. 
+9. Once the story has been finalized and agreed upon by the team, the info from the story is then copied into Github's actual story tracking system.
+10. This entire process is completed at least once per story within their acceptance criteria.
