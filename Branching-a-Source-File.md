@@ -24,14 +24,18 @@ Acceptance Criteria for the group project will go through a series of forks in o
 9. Once the story has been finalized and agreed upon by the team, the info from the story is then copied into Github's actual story tracking system.
 10. This entire process is completed at least once per story within their acceptance criteria.
 
-#Assignment Language
-###Preparing   Source Files
+# Assignment Language
+### Preparing Source Files
 • The product manager creates a new ﬁle in the standard master branch of their team repository. This ﬁle will be named for the story being deﬁned "[team name] acceptance criteria [story number]" 
-###Creating   a Branch
-• Each team member in   will create a new branch called "[team member name] Edits [Year + Month]"
-###Adding   Commits
-• Each team member will add their version of story# [story number] to the ﬁle created in step 1, saving these edits in their branch. • The edits from step 4 are staged and pushed to the branch created in step 3 and a pull request is made to the Team Lead.
-###Opening &   Submiting a   Pull Request
-• The Team lead provides the pull request and reviews changes made. • Changes can be discussed and altered using github's threaded discussion and alert tools.
-###Merging &   Deploying
-• Once the team lead has chosen a branch with the edits they prefer, they will then merge that branch into the master source ﬁle, ﬁnalizing only the changes from the chosen branch. • Once the story has been ﬁnalized and agreed upon by the team, the info from the story is then copied into Github's actual story tracking system. • This entire process is completed at least once per story within their acceptance criteria.
+### Creating a Branch
+• Each team member in will create a new branch called "[team member name] Edits [Year + Month]"
+### Adding Commits
+• Each team member will add their version of story# [story number] to the ﬁle created in step 1, saving these edits in their branch. 
+• The edits from step 4 are staged and pushed to the branch created in step 3 and a pull request is made to the Team Lead.
+### Opening & Submiting a Pull Request
+• The Team lead provides the pull request and reviews changes made. 
+• Changes can be discussed and altered using github's threaded discussion and alert tools.
+### Merging & Deploying
+• Once the team lead has chosen a branch with the edits they prefer, they will then merge that branch into the master source ﬁle, ﬁnalizing only the changes from the chosen branch. 
+• Once the story has been ﬁnalized and agreed upon by the team, the info from the story is then copied into Github's actual story tracking system. 
+• This entire process is completed at least once per story within their acceptance criteria.
