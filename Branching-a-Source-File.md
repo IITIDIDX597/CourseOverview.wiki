@@ -14,7 +14,7 @@ Branching allows team members to individually make edits to a source file withou
 Acceptance Criteria for the group project will go through a series of forks in order to demonstrate common use of branching a repository to make edits. There will be as many source files in the branch as there are stories. Edited files by each team member is then pushed to a new branch created in the fork. This is reviewed by the whole team during a pull request and changes are added or reverted into the original branch and file. The edits, once merged, are now permanent and show to all team members.
 
 ### In general the process will follow this outline:
-1. The product manager creates a new file in the standard master branch of their team repository. This file will be named for the story being defined "[team name] acceptance criteria [story number]
+1. The product manager creates as many new sources as stories in the standard master branch of their team repository. This files will be named for the stories being defined "[team name] acceptance criteria [story number]
 3. Each team member in will create a new branch called "StudentLastName_AcceptanceCriteria"
 4. Each team member will add their version of story# [story number] to the file created in step 1, saving these edits in their branch. 
 5. The edits from step 4 are staged and pushed to the branch created in step 3 and a pull request is made to the Team Lead.
