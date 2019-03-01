@@ -1,1 +1,1 @@
-© 2018 Adam Kallish, Trope Collaborative
+© 2019 Adam Kallish, Trope Collaborative
