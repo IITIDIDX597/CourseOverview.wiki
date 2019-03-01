@@ -15,7 +15,7 @@ Acceptance Criteria for the group project will go through a series of forks in o
 
 ### In general the process will follow this outline:
 1. The product manager creates a new file in the standard master branch of their team repository. This file will be named for the story being defined "[team name] acceptance criteria [story number]
-3. Each team member in will create a new branch called "[team member name] Edits [Year + Month]"
+3. Each team member in will create a new branch called "StudentLastName_AcceptanceCriteria"
 4. Each team member will add their version of story# [story number] to the file created in step 1, saving these edits in their branch. 
 5. The edits from step 4 are staged and pushed to the branch created in step 3 and a pull request is made to the Team Lead.
 6. The Team lead provides the pull request and reviews changes made. 
@@ -30,7 +30,7 @@ Acceptance Criteria for the group project will go through a series of forks in o
 #1. We have a source file that we're going to edit. The pencil icon allows you to make edits. We will be committing changes to a new branch. 
 
 ![branch 1](https://lh3.googleusercontent.com/EvXGSd-XYBtQ2ryrT0m6DZpOmo7dr_YDIvCSv8HmwTNhYFY6B7_9afsTKgGeLHqurV7Zx3A40ITaxFcCgxCZz-RggIU21JuGkSh_3UIfvezkEXgkJPoHE9XBjqRjVyNdGNMdVxm4Cay7f1xEvEBTYy9v_qy0p4fOm3Ggv84NsvzGXZmL0OnDRr64PhEUHcUsSlpXV10y8qWn-WnZZKJOaCaTI6cpdFr4TmSU_ohnW2DRob4YBzJf3AuHTiaBcJsOBihJaMEAKbVLt47RuK5QJW2tB3KKEb5b0Hw4LLJdGPCCYjBczMwdoAZwvYvbxGFGIzAhGvmTTL53uPVOeipbZaMgLmQmRT3gUjK_EyrLq7F2IZKq-x6ssXFCM_i2vcHSjHLA5R-SJiexUN0zTjHxM7YnrPSCUKFIvlkBylgbQdDoR0O1K63MvGwuIPNu32G_Yryt3Ns1jCytbQnRC9GKXlTaY4QRUczUkOWsI49s-_6ygxRcp66NAkUbS8jsfgT5vZRXHvR20M_ZcQlmIE7K6y-HJHYjP0LX0z7aKclg-LkZ3-xEX82kO16NRR555IfEhlRJABJ7PZd32oOOoHwYfJu6rAIOkNRSn0wIlXwDh4SVL26ZLcx8w9JER8sGbnotHuJTvDsUaWzBlGYxm35S0DJprvXO2zI=w994-h491-no)
-#2. Make your edits. When ready to save changes, choose to create a new branch for the commit. This branch name is what the project manager will see when you send a pull/review request.
+#2. Make your edits. When ready to save changes, create a new branch for the commit (StudentLastName_AcceptanceCriteria). This branch name is what the project manager will see when you send a pull/review request.
 
 ![branch 3](https://lh3.googleusercontent.com/I0pNtMB5DWSrWJhkp0g_FjYG3YqjzG0FRP2Su5dD4S89Xa7adCmk_jGzlieVtHquO34We45c_5ngjjp6HkBUFOEY3tzpx0KV8HLDEkdkSptSuD6xDxWDl43l7wZHUXxz-qpOP5Zg3o1xzXmOodFKDMXkjaKNkj-ifxfF_QsjB-gRmGujlCbjbNG_F9mTS7lrsKiALG3rQBxc0Ey2vdoF0wNPGZhBfEellJrwD-cffSTXlHzHxhP-f438r7Otu-hPEitOLSFO6TTibbULjMPG2RuZBmqi5Uql-3upa9pJc19yYRHp6doT6gCwkjq_9Bf_z77BX47_xu5zKjuAmagnMogVKsFEIMyq5XRGjDzTUROGFpek3hqcZr9U0aZw4vKi7FekcBXOnNOqlWb0kdGEaEjUMZqz_7D_IY8y6mU_WjDqTd-QEqHj5H_KfX6knPnOLn9k9rixRIE__ZqHDR9U6cPHQwaci3Wh8FcwRxt6xL8mIyflPBV3NdB2qD671BsKhN4NVAkMA8J0W18ytKFehx8tugPcxCIfunVcXu7V7H738OJ7oH6ZCL0AnppR7LrgK0iHLVIszcSTdDJBETQkRTCJxyjopgj1mrNai7dlybeZyvWnsod7nH1DGeupxFxXIVpAS5JePQeNAK6ZCG2gIzBwxVkB75A=w984-h362-no)
 #3. Under the pull requests tab, we will be creating a new one. The most recent changes will be listed at the top. We will go ahead and choose the newly created branch we saved edits to. Confirm the name is the same as what you created in step 1. 
