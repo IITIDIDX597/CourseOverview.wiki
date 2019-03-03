@@ -2,12 +2,12 @@
 Branching allows team members to individually make edits to a source file without overwriting the file in the repository. This is useful for when changes are needed but must be confirmed or discussed before merging edits into the master branch source file. The default location that files are stored is called the master branch. When a branch is created by a team member, they can store changes to any file in their new branch. This allows them to edit while the original file is still in use or referenced by the other team members. Once changes are completed, the team reviews those changes against the source file and merges or cancels the changes. Merging will overwrite the source file with those changes.
 
 ### Branch Vocabulary
-* Source File- The original copy of any file that will end up being edited within the forking process.
-* Branch- A sub category (folder, location) of a repository, where edits made are stored but not applied to the source files. 
-* Staging- Organizing and tagging edits as a group that is ready to be placed in a repository branch.
-* Pushing- Applying staged changes to a repository branch for others to view and work with.
-* Pull Request- A request for file edits on a chosen branch to be reviewed against source files for review.
-* Merge- The act of taking file edits from a chosen branch and then applying them to the original source files, finalizing the changes.
+* **Source File** The original copy of any file that will end up being edited within the forking process.
+* **Branch** A sub category (folder, location) of a repository, where edits made are stored but not applied to the source files. 
+* **Staging** Organizing and tagging edits as a group that is ready to be placed in a repository branch.
+* **Pushing** Applying staged changes to a repository branch for others to view and work with.
+* **Pull Request** A request for file edits on a chosen branch to be reviewed against source files for review.
+* **Merge** The act of taking file edits from a chosen branch and then applying them to the original source files, finalizing the changes.
 
 
 ### Class Acceptance Criteria Branching
