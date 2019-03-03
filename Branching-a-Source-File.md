@@ -16,7 +16,7 @@ Acceptance Criteria for the group project will go through a series of forks in o
 ### In general the process will follow this outline:
 01. The product manager creates as many new sources as stories in the standard master branch of their team repository. This files will be named for the stories being defined "[team name] acceptance criteria [story number]
 02. Each team member in will create a new branch called "StudentLastName_AcceptanceCriteria"
-03. Each team member will edit each version of their version of story# [story number] to the file created in step 1, saving these edits in their branch. 
+03. Each team member will edit the source file for each story# [story number] and save those edits within the branch they created in step 2. 
 04. The edits from step 4 are staged and pushed to the branch created in step 3 and a pull request is made to the Team Lead.
 05. The Team lead provides the pull request and reviews changes made. 
 06. Changes can be discussed and altered using github's threaded discussion and alert tools. 
