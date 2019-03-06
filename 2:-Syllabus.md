@@ -24,6 +24,7 @@ Each week there will be four pre-class activities that each student/team will ne
 * Review week presentation
 * To Do Exercise(s)
 
+**Schedule**
 * (Pre-Work to be completed for first class)
 * Week 1 : March 26 : Situational Awareness
 * Week 2 : April 02 : Project statement, hill statements; definitions
