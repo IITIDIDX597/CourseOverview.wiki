@@ -28,9 +28,9 @@ Each week there will be four pre-class activities that each student/team will ne
 * (Pre-Work to be completed for first class)
 * Week 1 : March 26 : Situational Awareness
 * Week 2 : April 02 : Project statement, hill statements; definitions
-* Week 3 : April 09 : Create Stories (issues), and general backlog of stories in GitHub 
-* Week 4 : April 16 : Visit Tandem
-* Week 5 : April 23 : Branching a source file, acceptance criteria for key stories and do a pull request
+* Week 3 : April 09 : Create Stories (issues), and general backlog of stories in GitHub
+* Week 4 : April 16 : Branching a source file, acceptance criteria for key stories and do a pull request
+* Week 5 : April 23 : Visit Huge
 * Week 6 : April 30 : Size each of the stories in the project backlog
 * Outside of Class (dates TBD) : Individual Dry run of presentations
 * Finals Week : May 07 : Presentation of work to a guest panel
