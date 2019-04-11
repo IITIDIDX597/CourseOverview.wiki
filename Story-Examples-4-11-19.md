@@ -75,3 +75,5 @@ So that I can get earn discounts from them .
 
 ### Feedback-
 You will want to take an example story and commit to the language. I choose that points would be earned in any related activity to earn discounts. If there are too many options in the story the scale can get out of hand quickly. The above example needs sub hill and hill information.
+
+https://github.com/IITIDIDX597/CourseOverview/wiki/Story-Examples-4-11-19
