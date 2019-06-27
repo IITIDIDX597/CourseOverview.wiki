@@ -4,7 +4,6 @@
 * understand why use agile to activate design thinking outcomes
 * activate teaming practices such as social contract, daily stand-ups and retrospectives
 * learn how an actual company applies agile to a market problem
-* create a business model canvas
 * create personas and define a problem statement to three “who, what, wow “ statements
 * break down statements into user stories and cluster into epics
 * create a backlog of prioritized work
