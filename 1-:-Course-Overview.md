@@ -17,7 +17,6 @@
 
 **Course Outline (may change)**
 * Why use Agile to deliver solutions?
-* Problem Statements and Business Model Canvas
 * Visit company integrating design thinking and practicing agile
 * Personas and linking to problem statement
 * Story statements to epics (body of work)
