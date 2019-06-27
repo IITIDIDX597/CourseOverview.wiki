@@ -58,8 +58,8 @@ As graduate students, I expect each of you to be professional, motivated and fol
 * Innovative uses of digital tools to meet team goals - 10%
 * Class Participation - 30%
 
-_One missed class will result in a reduction in one letter grade._
-_Two late incidents without warning will result in a reduction in one letter grade. _
+_One missed class will result in a reduction in one letter grade._  
+_Two late incidents without warning will result in a reduction in one letter grade. _  
 
 One big thing I have seen in classes are students coming late into class. This will not be acceptable and ruins the class for everyone else. You are expected to show up a few minutes BEFORE class starts. 
 
