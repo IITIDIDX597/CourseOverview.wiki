@@ -101,12 +101,11 @@
 
 * Pipelines  :  are columns on the task board that organize a teams issues (tasks). Issues move between pipelines from left to right as they progress through the development cycle.
 
+* Epics  :  is a body of work. You can associate specific task numbers to an epic and sort by epic on the Kanban
+
 * Labels  :  are the tagging system used to convey more information about each issue and they can be filtered by label.
 
 * Milestone  :  Sprint in GitHub
-
-- - - - - - - - - - - - - - - - - - -
-**The Work**
 
 * Product Backlog  :  Master Story List in GitHub
 
