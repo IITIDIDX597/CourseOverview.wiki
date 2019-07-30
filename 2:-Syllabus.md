@@ -29,8 +29,8 @@ Each week there will be four pre-class activities that each student/team will ne
 * Week 1 : August 22 : Situational Awareness
 * Week 2 : August 29 : Project statement, hill statements; definitions
 * Week 3 : September 05 : Stories & Epics
-* Week 4 : September 12 : Acceptance Criteria
-* Week 5 : September 19 : Visit to Tandem
+* Week 4 : September 12 : Visit to Tandem
+* Week 5 : September 19 : Acceptance Criteria
 * Week 6 : September 26 : Sizing and Prioritize the Backlog
 * Outside of Class (dates TBD) : Individual Dry run of presentations
 * Finals Week : October 03 : Presentation of work to a guest panel
