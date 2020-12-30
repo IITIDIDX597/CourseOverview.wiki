@@ -1,5 +1,4 @@
-**Special Topics: Agile Culture - 27518 - IDX 597**  
-Kaplan Institute, Room  225  
+**Special Topics: Agile Culture - 27518 - IDX 597**   
 Thursdays from 0600-0900pm  
 _Adam Kallish, Instructor_  
 _akallish.id.iit.edu_  
@@ -26,14 +25,14 @@ Each week there will be four pre-class activities that each student/team will ne
 
 **Schedule**
 * (Pre-Work to be completed for first class)
-* Week 1 : August 22 : Situational Awareness
-* Week 2 : August 29 : Project statement, hill statements; definitions
-* Week 3 : September 05 : Stories & Epics
-* Week 4 : September 12 : Visit to Tandem
-* Week 5 : September 19 : Acceptance Criteria
-* Week 6 : September 26 : Sizing and Prioritize the Backlog
+* Week 1 : January 21 : Situational Awareness
+* Week 2 : January 28 : Project statement, hill statements; definitions
+* Week 3 : February 04 : Stories & Epics
+* Week 4 : February 11 : Presentation by company that is doing Design Thinking + Agile
+* Week 5 : February 25 : Acceptance Criteria
+* Week 6 : March 04 : Sizing and Prioritize the Backlog
 * Outside of Class (dates TBD) : Individual Dry run of presentations
-* Finals Week : October 03 : Presentation of work to a guest panel
+* Finals Week : March 18 : Presentation of work to a guest panel
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 **Use of Blackboard, Mural, Git Hub and Zen Hub**
