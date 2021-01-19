@@ -32,7 +32,7 @@ Each week there will be four pre-class activities that each student/team will ne
 * Week 5 : February 25 : Acceptance Criteria
 * Week 6 : March 04 : Sizing and Prioritize the Backlog
 * Outside of Class (dates TBD) : Individual Dry run of presentations
-* Finals Week : March 18 : Presentation of work to a guest panel
+* Finals Week : March 11 : Presentation of work to a guest panel
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 **Use of Blackboard, Mural, Git Hub and Zen Hub**
