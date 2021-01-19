@@ -61,6 +61,3 @@ _One missed class will result in a reduction in one letter grade._
 _Two late incidents without warning will result in a reduction in one letter grade. _  
 
 One big thing I have seen in classes are students coming late into class. This will not be acceptable and ruins the class for everyone else. You are expected to show up a few minutes BEFORE class starts. 
-
-If Adam has to travel a specific week for work, the class will be held through Google Hangouts. If you do not have a Google account, sign up for one so I can invite you to a hangout.
-https://hangouts.google.com/group/phe0uhBJPmz5KTwu1
