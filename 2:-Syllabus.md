@@ -51,7 +51,7 @@ All of these platforms are instrumented meaning that every time a student does s
 **If Adam Travels**
 
 I may need to travel and we will meet via Zoom during our synchronous class time. I will Slack the class when I will be out of town.
-[https://iit-edu.zoom.us/j/2511999509](https://iit-edu.zoom.us/j/2511999509) 
+https://iit-edu.zoom.us/j/2511999509 
 Passcode : 680391
 
 Log in five minutes before the start of class. We will meet collectively, and then we will meet in team rooms. I will go from team room to team room to help teams improve their thinking and concepts done during the week. The other teams will work virtually through their Zoom room. 
