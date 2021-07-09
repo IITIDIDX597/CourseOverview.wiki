@@ -25,14 +25,14 @@ Each week there will be four pre-class activities that each student/team will ne
 
 **Schedule**
 * (Pre-Work to be completed for first class)
-* Week 1 : January 21 : Situational Awareness
-* Week 2 : January 28 : Project statement, hill statements; definitions
-* Week 3 : February 04 : Stories & Epics
-* Week 4 : February 11 : Presentation by company that is doing Design Thinking + Agile
-* Week 5 : February 25 : Acceptance Criteria
-* Week 6 : March 04 : Sizing and Prioritize the Backlog
+* Week 1 : August 26 : Situational Awareness
+* Week 2 : September 02 : Project statement, hill statements; definitions
+* Week 3 : September 09 : Stories & Epics
+* Week 4 : September 16 : Presentation by company that is doing Design Thinking + Agile
+* Week 5 : September 23 : Acceptance Criteria
+* Week 6 : September 30 : Sizing and Prioritize the Backlog
 * Outside of Class (dates TBD) : Individual Dry run of presentations
-* Finals Week : March 11 : Presentation of work to a guest panel
+* Finals Week : October 07 : Presentation of work to a guest panel
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 **Use of Blackboard, Mural, Git Hub and Zen Hub**
@@ -45,7 +45,16 @@ Blackboard : Will not use.
 **Git Hub** : Team repository of stories and backlog of work to be updated daily
 **ZenHub** : Team Kanban to be updated daily
 
-All of these platforms are instrumented meaning that everytime a student does something, the instructor gets a notification of what was done. This is the new world of digital platforms so please do not freak out ;-). This is done to understand the velocity of a team and that the instructor knows what work has been done so class time is more about collaborating to improve the work. 
+All of these platforms are instrumented meaning that every time a student does something, the instructor gets a notification of what was done. This is the new world of digital platforms so please do not freak out ;-). This is done to understand the velocity of a team and that the instructor knows what work has been done so class time is more about collaborating to improve the work. 
+
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+**If Adam Travels**
+
+I may need to travel and we will meet via Zoom during our synchronous class time. I will Slack the class when I will be out of town.
+
+Passcode : 680391
+
+Log in five minutes before the start of class. We will meet collectively, and then we will meet in team rooms. I will go from team room to team room to help teams improve their thinking and concepts done during the week. The other teams will work virtually through their Zoom room. 
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 **Format & Grading**
