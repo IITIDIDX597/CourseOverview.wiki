@@ -1,5 +1,5 @@
 **Special Topics: Agile Culture - 27518 - IDX 597**   
-Thursdays from 0600-0900pm  
+Wednesdays from 0600-0900pm  
 _Adam Kallish, Instructor_  
 _akallish.id.iit.edu_  
 _312.560.0954 cell_  
@@ -25,14 +25,14 @@ Each week there will be four pre-class activities that each student/team will ne
 
 **Schedule**
 * (Pre-Work to be completed for first class)
-* Week 1 : August 26 : Situational Awareness
-* Week 2 : September 02 : Project statement, hill statements; definitions
-* Week 3 : September 09 : Stories & Epics
-* Week 4 : September 16 : Presentation by company that is doing Design Thinking + Agile
-* Week 5 : September 23 : Acceptance Criteria
-* Week 6 : September 30 : Sizing and Prioritize the Backlog
+* Week 1 : August 25 : Situational Awareness
+* Week 2 : September 01 : Project statement, hill statements; definitions
+* Week 3 : September 08 : Stories & Epics
+* Week 4 : September 14 : Presentation by company that is doing Design Thinking + Agile
+* Week 5 : September 22 : Acceptance Criteria
+* Week 6 : September 29 : Sizing and Prioritize the Backlog
 * Outside of Class (dates TBD) : Individual Dry run of presentations
-* Finals Week : October 07 : Presentation of work to a guest panel
+* Finals Week : October 06 : Presentation of work to a guest panel
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 **Use of Blackboard, Mural, Git Hub and Zen Hub**
