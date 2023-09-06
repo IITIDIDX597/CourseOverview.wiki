@@ -29,7 +29,7 @@ Week by Week Themes: Each week there will be four pre-class activities that each
 * Week 03 : November 01 = Hills
 * Week 04 : November 08 = Stories and Epics
 * Week 05 : November 15 = Acceptance Criteria
-* Week 06 : November 29 = Sizing
+* Week 06 : November 29 = Relative Estimating
 * Dry Run Team Presentation
 * Week 07 : December 06  = Final Review
 
