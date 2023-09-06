@@ -25,9 +25,9 @@ Week by Week Themes: Each week there will be four pre-class activities that each
 
 (Pre-Work to be completed for first class)
 * Week 01 : October 18 = Situational Awareness
-* Week 02 : October 25 = Hills
-* Week 03 : November 01 = Stories and Epics
-* Week 04 : November 08 = Visit Evan Chan
+* Week 02 : October 25 = Choose Problem
+* Week 03 : November 01 = Hills
+* Week 04 : November 08 = Stories and Epics
 * Week 05 : November 15 = Acceptance Criteria
 * Week 06 : November 29 = Sizing
 * Dry Run Team Presentation
