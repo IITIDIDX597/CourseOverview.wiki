@@ -1,6 +1,6 @@
 **Special Topics: Agile Culture IDX 597**   
-Wednesdays from 09:00am-12:00pm 
-Room KI-227
+_Wednesdays from 09:00am-12:00pm 
+_Room KI-227
 _Adam Kallish, Instructor_  
 _akallish.id.iit.edu_  
 _312.560.0954 cell_  
