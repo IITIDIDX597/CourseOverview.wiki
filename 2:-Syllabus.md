@@ -18,11 +18,9 @@ pre class content to be consumed and understood
 class discussion and team working time to tackle key progress and any blockers that reduce velocity
 Week by Week Themes: Each week there will be four pre-class activities that each student/team will need to do by the MONDAY before the class meeting:
 
-* Review online written content
-* Review videos
-* Review week presentation
-* To Do Exercise(s)
-* Team Reflection
+* Week by Week Themes: Each week there will be four pre-class activities that each student/team will need to do by the TUESDAY before the class meeting:– Review online written content– Review videos– Review week presentation– To Do Exercise(s)– Team Reflectio
+* Team working time to tackle key progress and any blockers that reduce velocity 
+* Cass discussions
 
 (Pre-Work to be completed for first class)
 * Week 01 : October 18 = Situational Awareness
