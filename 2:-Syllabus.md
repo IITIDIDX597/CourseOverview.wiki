@@ -57,7 +57,8 @@ Log in five minutes before the start of class. We will meet collectively, and th
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 **Format & Grading**
 
-As graduate students, I expect each of you to be professional, motivated and follow-through on all commitments to make this course a success. 
+![image](https://github.com/IITIDIDX597/CourseOverview/assets/35602533/0a0d61ce-3cb1-47c8-8ca9-76a83c907d24)
+As graduate students, I expect each of you to be professional, motivated and follow-through on all commitments to make this course a success. Each team will be graded, so individual contributor and team performance go hand in hand.
 
 * Completion of weekly tasks - 50%
 * Use of Slack, Mural Git Hub, Zenhub - 10%
